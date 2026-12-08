@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FrozenMart - Wholesale Frozen Products</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f7fa;
+        }
+
+        header {
+            background: #064663;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .banner {
+            background: #087ca7;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product h3 {
+            color: #064663;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background: #087ca7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #064663;
+        }
+
+        footer {
+            background: #064663;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>❄ FrozenMart</h1>
+    <p>Wholesale Frozen Food Products</p>
+</header>
+
+<div class="banner">
+    <h2>Welcome to FrozenMart!</h2>
+    <p>Your Trusted Wholesale Frozen Food Supplier</p>
+    <h3>Quality Products | Best Prices | Bulk Orders</h3>
+</div>
+
+<div class="container">
+
+    <h2>Our Frozen Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>Frozen Chicken</h3>
+            <p>Premium Quality Frozen Chicken</p>
+            <p class="price">₹250 / KG</p>
+            <button onclick="order('Frozen Chicken')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Frozen Fish</h3>
+            <p>Fresh Frozen Seafood</p>
+            <p class="price">₹300 / KG</p>
+            <button onclick="order('Frozen Fish')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Frozen Prawns</h3>
+            <p>Premium Frozen Prawns</p>
+            <p class="price">₹450 / KG</p>
+            <button onclick="order('Frozen Prawns')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Frozen French Fries</h3>
+            <p>Ready to Cook French Fries</p>
+            <p class="price">₹150 / KG</p>
+            <button onclick="order('Frozen French Fries')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Frozen Green Peas</h3>
+            <p>Quality Frozen Vegetables</p>
+            <p class="price">₹120 / KG</p>
+            <button onclick="order('Frozen Green Peas')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <h3>Frozen Sweet Corn</h3>
+            <p>Premium Frozen Sweet Corn</p>
+            <p class="price">₹100 / KG</p>
+            <button onclick="order('Frozen Sweet Corn')">Order Now</button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <h3>FrozenMart Wholesale</h3>
+    <p>For bulk orders and enquiries, contact us.</p>
+    <p>© 2026 FrozenMart. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function order(product) {
+        alert("Thank you for choosing FrozenMart! You selected: " + product);
+    }
+</script>
+
+</body>
+</html>
